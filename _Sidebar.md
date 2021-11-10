@@ -14,7 +14,7 @@
   - [Prototype & UI Design](https://github.com/codestates/OnWedding/wiki/Prototype-&-UI-Design)
   - [Wireframe](https://github.com/codestates/OnWedding/wiki/Wireframe)
   - Final App View
-  - [API](https://github.com/codestates/OnWedding/wiki/API)
+  - [API](https://namhunkim.gitbook.io/onwedding/)
   - FlowChart
 
 - 기술 레퍼런스
