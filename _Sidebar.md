@@ -1,1 +1,1 @@
-[test](https://github.com/codestates/OnWedding/wiki/---Home)
+- [test](https://github.com/codestates/OnWedding/wiki/---Home)
