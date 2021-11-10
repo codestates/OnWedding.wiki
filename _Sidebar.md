@@ -4,7 +4,7 @@
   - [Worklog](https://github.com/codestates/OnWedding/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/OnWedding/wiki/%ED%8C%80-%EB%A3%B0)
   - To Do List
-  - Not To Do List
+  - [Not To Do List](링크)
 
 - 기획
   - [Requirements](https://github.com/codestates/OnWedding/wiki/Requirements)
