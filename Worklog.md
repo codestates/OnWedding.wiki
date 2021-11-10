@@ -1,6 +1,6 @@
 <details>
-<summary>{토글리스트의 title}</summary>
+<summary>김남훈</summary>
 <div markdown="1">       
-  {토글리스트의 content}
+  내용
 </div>
 </details>
