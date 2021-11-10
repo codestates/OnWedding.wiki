@@ -5,7 +5,7 @@
   - [Team Rule](https://github.com/codestates/OnWedding/wiki/%ED%8C%80-%EB%A3%B0)
 
 - 기획
-  - Requirements
+  - [Requirements](https://github.com/codestates/OnWedding/wiki/Requirements)
   - [DB schema](https://github.com/codestates/OnWedding/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
   - [Prototype & UI Design](https://github.com/codestates/OnWedding/wiki/Prototype-&-UI-Design)
   - [Wireframe](https://github.com/codestates/OnWedding/wiki/Wireframe)
