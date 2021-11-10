@@ -3,7 +3,7 @@
 - 팀
   - [Worklog](https://github.com/codestates/OnWedding/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/OnWedding/wiki/%ED%8C%80-%EB%A3%B0)
-  - [To Do List]
+  - [To Do List](https://github.com/codestates/OnWedding/wiki/To-Do-List)
   - [Not To Do List]
 
 
