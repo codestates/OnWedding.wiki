@@ -1,2 +1,2 @@
-- [test](https://github.com/codestates/OnWedding/wiki/---Home)
-  - sd
+- [홈](https://github.com/codestates/OnWedding/wiki/---Home)
+- 팀
