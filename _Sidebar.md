@@ -2,7 +2,7 @@
 
 - 팀
   - Worklog
-  - Team Rule
+  - [Team Rule](https://github.com/codestates/OnWedding/wiki/%ED%8C%80-%EB%A3%B0)
 
 - 기획
   - Requirements
