@@ -7,9 +7,8 @@
 - 기획
   - Requirements
   - [DB schema](https://github.com/codestates/OnWedding/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
-  - Prototype
+  - Prototype & UI Design
   - [Wireframe](https://github.com/codestates/OnWedding/wiki/Wireframe)
-  - UI Design
   - Final App View
   - API
   - FlowChart
