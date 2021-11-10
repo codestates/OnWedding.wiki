@@ -1,3 +1,4 @@
 - [홈](https://github.com/codestates/OnWedding/wiki/---Home)
 - 팀
-  - ㅁㄴㅇ
+  - Worklog
+  - Team Rule
