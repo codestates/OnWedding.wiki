@@ -1,7 +1,7 @@
 - [홈](https://github.com/codestates/OnWedding/wiki)
 
 - 팀
-  - Worklog
+  - [Worklog](https://github.com/codestates/OnWedding/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/OnWedding/wiki/%ED%8C%80-%EB%A3%B0)
 
 - 기획
