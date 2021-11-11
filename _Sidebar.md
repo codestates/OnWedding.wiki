@@ -15,6 +15,6 @@
   - [Wireframe](https://github.com/codestates/OnWedding/wiki/Wireframe)
   - Final App View
   - [API](https://namhunkim.gitbook.io/onwedding/)
-  - FlowChart
+  - [FlowChart](https://github.com/codestates/OnWedding/wiki/Flow-Chart)
 
 - 기술 레퍼런스
