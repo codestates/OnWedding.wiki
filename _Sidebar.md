@@ -1,4 +1,4 @@
-- [홈](https://github.com/codestates/OnWedding/wiki)
+- 🏠[홈](https://github.com/codestates/OnWedding/wiki)
 
 - 팀
   - [Worklog](https://github.com/codestates/OnWedding/wiki/Worklog)
