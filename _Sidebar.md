@@ -17,4 +17,4 @@
   - 📨 [API](https://namhunkim.gitbook.io/onwedding-1/)
   - 🔜 [FlowChart](https://github.com/codestates/OnWedding/wiki/Flow-Chart)
 
-- 기술 레퍼런스
+- [기술 레퍼런스](https://github.com/codestates/OnWedding/wiki/stack)
