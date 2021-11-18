@@ -2,6 +2,9 @@
 <summary>김남훈</summary>
 <div markdown="1">       
 <br>
+<b>Role</b>: Team Leader
+<br>
+<br>
 <b>Position</b>: Back-end
 <br>
 <br>
@@ -41,7 +44,10 @@
 
 <details>
 <summary>김종서</summary>
-<div markdown="1">       
+<div markdown="1">      
+<br>
+<b>Role</b>: Team Member
+<br> 
 <br>
 <b>Position</b>: Back-end
 <br>
@@ -81,7 +87,10 @@
 
 <details>
 <summary>김태형</summary>
-<div markdown="1">       
+<div markdown="1">     
+<br>
+<b>Role</b>: Team Member
+<br>   
 <br>
 <b>Position</b>: Front-end
 <br>
@@ -121,7 +130,10 @@
 
 <details>
 <summary>허덕환</summary>
-<div markdown="1">       
+<div markdown="1">     
+<br>
+<b>Role</b>: Team Member
+<br>   
 <br>
 <b>Position</b>: Front-end
 <br>
