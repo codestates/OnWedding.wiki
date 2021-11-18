@@ -29,9 +29,6 @@
 <ul>
 <li>Server 개발 환경 구축</li>
 <li>Client 개발 환경 구축</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
 </ul>
 <br>
 <h3>3. Auth API</h3>
