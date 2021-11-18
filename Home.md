@@ -27,8 +27,8 @@
 <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">
-<img src="https://img.shields.io/badge/[기술이름]-[제외색상번호]?style=for-the-badge&logo=[아이콘이름]&logoColor=white">
-<img src="https://img.shields.io/badge/[기술이름]-[제외색상번호]?style=for-the-badge&logo=[아이콘이름]&logoColor=white">
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=Express&logoColor=white">
+<img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white">
 <img src="https://img.shields.io/badge/[기술이름]-[제외색상번호]?style=for-the-badge&logo=[아이콘이름]&logoColor=white">
 <img src="https://img.shields.io/badge/[기술이름]-[제외색상번호]?style=for-the-badge&logo=[아이콘이름]&logoColor=white">
 
