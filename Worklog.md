@@ -61,7 +61,7 @@
 <b>Contributes:</b>
 <br>
 <br>
-1. `BASIC`
+1. 큰 틀에서의 기능 구현
 <ul>
 <li>세부 기능 구현</li>
 <li>세부 기능 구현</li>
