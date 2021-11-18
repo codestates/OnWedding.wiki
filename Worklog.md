@@ -1,12 +1,9 @@
 <details>
 <summary>김남훈</summary>
 <div markdown="1">       
-**Position**<br>
-* Back-end<br>
-<br>
-**Contributions**
-* ㄹㅇㄴㄹㅁㄴㅇ
-* ㄹㄴㅇㅁㄹㄴㅁㅇ
+<b>Position</b>
+<li>fdfs</li>
+<li>fdfs</li>
 </div>
 </details>
 
