@@ -1,8 +1,8 @@
 # Front-end
 
-![My First Board](https://user-images.githubusercontent.com/85797255/141246146-0ea3217e-052c-49c4-b14b-200a7929f103.jpg)
+![First_project_Flow-Chart (2)](https://user-images.githubusercontent.com/85797255/142428560-e9d02c17-fa65-4010-aa76-32da5569eb26.jpg)
 
 # Back-end
 
-![First_project_Flow-Chart](https://user-images.githubusercontent.com/85797255/141341221-be1dd1d4-a664-4fae-975d-2a5e15e38480.jpg)
+![First_project_Flow-Chart (1)](https://user-images.githubusercontent.com/85797255/142428573-5285058c-fb00-422d-b400-e7b3fbe4c768.jpg)
 
