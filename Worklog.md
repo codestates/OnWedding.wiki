@@ -8,6 +8,9 @@
 <b>Position</b>: Back-end
 <br>
 <br>
+<b>Stack</b>: JavaScript, Node.js, Express.JS, Sequellize, MySql, JWT
+<br>
+<br>
 <b>Contributes:</b>
 <br>
 <br>
@@ -52,10 +55,13 @@
 <b>Position</b>: Back-end
 <br>
 <br>
+<b>Stack</b>: JavaScript, Node.js, Express.JS, Sequellize, MySql, JWT
+<br>
+<br>
 <b>Contributes:</b>
 <br>
 <br>
-1. 큰 틀에서의 기능 구현
+1. `BASIC`
 <ul>
 <li>세부 기능 구현</li>
 <li>세부 기능 구현</li>
