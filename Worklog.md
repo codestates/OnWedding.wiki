@@ -1,8 +1,10 @@
 <details>
 <summary>김남훈</summary>
 <div markdown="1">       
-- Position
-- Contributions
+ **Position**
+ * dfa
+ **Contributions**
+ * dfd
 </div>
 </details>
 
