@@ -152,35 +152,41 @@
 <b>Position</b>: Front-end
 <br>
 <br>
+<b>Stack</b>: JavaScript, React, React-Router-Dome, Styled Component, Axios,
+<br>
+<br>
 <b>Contributes:</b>
 <br>
 <br>
-<h3>1. 큰 틀에서의 기능 구현</h3>
+<h3>1. BASIC</h3>
 <ul>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
+<li>flowChart 작성</li>
+<li>Client 개발 환경 구축</li>
+</ul>
+<br>
+<h3>2. Page, Component 작성</h3>
+<ul>
+<li>로그인 모달 컴포넌트 구현</li>
+<li>회원가입 페이지 작성</li>
+<li>비밀번호 변경 페이지 작성</li>
+<li>회원탈퇴 페이지 작성</li>
 <li>세부 기능 구현</li>
 </ul>
 <br>
-<h3>2. 큰 틀에서의 기능 구현</h3>
+<h3>3. 클라이언트 인증 유효성검사 구현</h3>
 <ul>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
+<li>로그인에 유효성검사 구현(Email, Password)</li>
+<li>회원가입에 필요한 각종 유효성검사 구현(Email, Password 등 각종 형식) </li>
+<li>비밀번호 변경 유효성검사 구현</li>
 </ul>
 <br>
-<h3>3. 큰 틀에서의 기능 구현</h3>
+<h3>4. CSS</h3>
 <ul>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
+<li>회원가입 페이지, 로그인 모달 컴포넌트 CSS 작성</li>
+<li>마이페이지, 비밀번호변경, 탈퇴 페이지 CSS 작성</li>
+<li>Footer 컴포넌트 CSS 작성</li>
+<li>반응형 페이지, 컴포넌트 구현</li>
+<li></li>
 </ul>
-<br>
 </div>
 </details>
