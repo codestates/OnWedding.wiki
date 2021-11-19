@@ -152,7 +152,7 @@
 <b>Position</b>: Front-end
 <br>
 <br>
-<b>Stack</b>: JavaScript, React, React-Router-Dome, Styled Component, Axios,
+<b>Stack</b>: JavaScript, React, React-Router-Dome, React-hooks,Styled Component, Axios,
 <br>
 <br>
 <b>Contributes:</b>
