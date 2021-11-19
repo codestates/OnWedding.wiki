@@ -186,7 +186,6 @@
 <li>마이페이지, 비밀번호변경, 탈퇴 페이지 CSS 작성</li>
 <li>Footer 컴포넌트 CSS 작성</li>
 <li>반응형 페이지, 컴포넌트 구현</li>
-<li></li>
 </ul>
 </div>
 </details>
