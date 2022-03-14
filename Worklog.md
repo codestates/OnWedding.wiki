@@ -109,6 +109,9 @@
 <b>Position</b>: Front-end
 <br>
 <br>
+<b>Stack</b>: JavaScript, React, React-Router, React-hooks, Styled Component, Axios
+<br>
+<br>
 <b>Contributes:</b>
 <br>
 <br>
